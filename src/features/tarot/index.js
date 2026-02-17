@@ -1,0 +1,1 @@
+export { TarotPage } from './TarotPage';
